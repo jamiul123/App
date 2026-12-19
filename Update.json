@@ -1,16 +1,11 @@
 {
-  "versionCode": 2,
-  "versionName": "2.0",
+  "versionCode": 1,
+  "versionName": "1.0",
   "updateAvailable": false,
   "appEnabled": true,
   "freeMode": false,
   "maintenance": false,
   "maintenanceMessage": "অ্যাপটি বর্তমানে রক্ষণাবেক্ষণে রয়েছে।",
   "pendingMessage": "আপনার ডিভাইস অনুমোদনের অপেক্ষায় রয়েছে।",
-  "approvedHwid": [
-    "DEVICE_ID_001",
-    "DEVICE_ID_002",
-    "DEVICE_ID_003",
-    "DEVICE_ID_004"
-  ]
+  "approvedHwid": []
 }
